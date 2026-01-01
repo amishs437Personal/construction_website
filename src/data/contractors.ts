@@ -1,0 +1,223 @@
+export interface Contractor {
+  id: string;
+  name: string;
+  company: string;
+  specialty: string;
+  experience: number;
+  rating: number;
+  reviewCount: number;
+  hourlyRate: number;
+  location: string;
+  bio: string;
+  skills: string[];
+  portfolio: {
+    title: string;
+    image: string;
+    description: string;
+  }[];
+  verified: boolean;
+  availability: 'available' | 'busy' | 'unavailable';
+}
+
+export const contractors: Contractor[] = [
+  {
+    id: '1',
+    name: 'Marcus Chen',
+    company: 'Chen Construction Co.',
+    specialty: 'Commercial Buildings',
+    experience: 15,
+    rating: 4.9,
+    reviewCount: 127,
+    hourlyRate: 85,
+    location: 'San Francisco, CA',
+    bio: 'Specializing in sustainable commercial construction with LEED certification expertise. Built over 50 commercial projects across the Bay Area.',
+    skills: ['Steel Framing', 'LEED Certified', 'Project Management', 'Blueprint Reading'],
+    portfolio: [
+      { title: 'Tech Campus HQ', image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800', description: '50,000 sq ft tech office' },
+      { title: 'Green Office Tower', image: 'https://images.unsplash.com/photo-1545324418-cc6e8fc5c5e9?w=800', description: 'LEED Platinum certified' },
+      { title: 'Retail Complex', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800', description: 'Mixed-use development' },
+    ],
+    verified: true,
+    availability: 'available',
+  },
+  {
+    id: '2',
+    name: 'Sarah Mitchell',
+    company: 'Mitchell Home Builders',
+    specialty: 'Residential Remodeling',
+    experience: 12,
+    rating: 4.8,
+    reviewCount: 89,
+    hourlyRate: 65,
+    location: 'Austin, TX',
+    bio: 'Transforming homes with modern designs while preserving character. Expert in kitchen and bathroom renovations with a focus on quality craftsmanship.',
+    skills: ['Kitchen Remodels', 'Bathroom Design', 'Hardwood Flooring', 'Custom Cabinetry'],
+    portfolio: [
+      { title: 'Modern Kitchen Makeover', image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800', description: 'Complete kitchen renovation' },
+      { title: 'Luxury Master Bath', image: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800', description: 'Spa-inspired bathroom' },
+      { title: 'Open Concept Living', image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800', description: 'Wall removal & redesign' },
+    ],
+    verified: true,
+    availability: 'available',
+  },
+  {
+    id: '3',
+    name: 'Roberto Garcia',
+    company: 'Garcia Concrete & Masonry',
+    specialty: 'Concrete & Foundation',
+    experience: 20,
+    rating: 4.7,
+    reviewCount: 156,
+    hourlyRate: 75,
+    location: 'Miami, FL',
+    bio: 'Third-generation concrete specialist with expertise in decorative concrete, foundations, and structural work. Hurricane-resistant construction expert.',
+    skills: ['Decorative Concrete', 'Foundation Work', 'Stamped Concrete', 'Structural Repair'],
+    portfolio: [
+      { title: 'Stamped Patio', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800', description: 'Custom stamped design' },
+      { title: 'Commercial Foundation', image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800', description: '10,000 sq ft foundation' },
+      { title: 'Pool Deck', image: 'https://images.unsplash.com/photo-1572331165267-854da2b10ccc?w=800', description: 'Slip-resistant pool area' },
+    ],
+    verified: true,
+    availability: 'busy',
+  },
+  {
+    id: '4',
+    name: 'Emily Thompson',
+    company: 'Thompson Electric',
+    specialty: 'Electrical Systems',
+    experience: 10,
+    rating: 4.9,
+    reviewCount: 98,
+    hourlyRate: 90,
+    location: 'Denver, CO',
+    bio: 'Licensed master electrician specializing in smart home installations, solar integration, and commercial electrical systems. Safety-first approach.',
+    skills: ['Smart Home', 'Solar Installation', 'Commercial Wiring', 'EV Chargers'],
+    portfolio: [
+      { title: 'Smart Home Setup', image: 'https://images.unsplash.com/photo-1558002038-1055907df827?w=800', description: 'Full home automation' },
+      { title: 'Solar Array', image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800', description: '15kW residential solar' },
+      { title: 'Commercial Rewire', image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800', description: 'Office building upgrade' },
+    ],
+    verified: true,
+    availability: 'available',
+  },
+  {
+    id: '5',
+    name: 'James Wilson',
+    company: 'Wilson Roofing & Siding',
+    specialty: 'Roofing & Exteriors',
+    experience: 18,
+    rating: 4.6,
+    reviewCount: 203,
+    hourlyRate: 70,
+    location: 'Seattle, WA',
+    bio: 'Expert in Pacific Northwest weather-resistant roofing. Specializing in metal roofs, cedar shakes, and complete exterior renovations.',
+    skills: ['Metal Roofing', 'Cedar Shakes', 'Siding Installation', 'Gutter Systems'],
+    portfolio: [
+      { title: 'Standing Seam Metal', image: 'https://images.unsplash.com/photo-1632207691143-643e2a9a9361?w=800', description: 'Modern metal roof' },
+      { title: 'Cedar Shake Restoration', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800', description: 'Historic home restoration' },
+      { title: 'Complete Exterior', image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800', description: 'Full exterior makeover' },
+    ],
+    verified: false,
+    availability: 'available',
+  },
+  {
+    id: '6',
+    name: 'David Kim',
+    company: 'Kim Plumbing Solutions',
+    specialty: 'Plumbing & HVAC',
+    experience: 14,
+    rating: 4.8,
+    reviewCount: 145,
+    hourlyRate: 80,
+    location: 'Chicago, IL',
+    bio: 'Master plumber with expertise in both residential and commercial systems. Specializing in tankless water heaters and radiant floor heating.',
+    skills: ['Tankless Heaters', 'Pipe Repair', 'Radiant Heating', 'Drain Cleaning'],
+    portfolio: [
+      { title: 'Tankless Installation', image: 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800', description: 'Energy-efficient system' },
+      { title: 'Bathroom Plumbing', image: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800', description: 'Complete remodel' },
+      { title: 'Commercial HVAC', image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800', description: 'Office building system' },
+    ],
+    verified: true,
+    availability: 'available',
+  },
+  {
+    id: '7',
+    name: 'Lisa Rodriguez',
+    company: 'Rodriguez Landscaping & Hardscape',
+    specialty: 'Landscaping & Outdoor',
+    experience: 11,
+    rating: 4.9,
+    reviewCount: 178,
+    hourlyRate: 55,
+    location: 'Phoenix, AZ',
+    bio: 'Desert landscaping expert creating stunning outdoor living spaces. Specializing in drought-tolerant designs and custom hardscaping.',
+    skills: ['Hardscaping', 'Xeriscaping', 'Outdoor Kitchens', 'Irrigation'],
+    portfolio: [
+      { title: 'Desert Oasis', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800', description: 'Xeriscaped backyard' },
+      { title: 'Outdoor Kitchen', image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800', description: 'Full outdoor cooking area' },
+      { title: 'Paver Patio', image: 'https://images.unsplash.com/photo-1572331165267-854da2b10ccc?w=800', description: 'Custom stone patio' },
+    ],
+    verified: true,
+    availability: 'busy',
+  },
+  {
+    id: '8',
+    name: 'Thomas Wright',
+    company: 'Wright Custom Carpentry',
+    specialty: 'Carpentry & Woodwork',
+    experience: 22,
+    rating: 4.9,
+    reviewCount: 234,
+    hourlyRate: 95,
+    location: 'Portland, OR',
+    bio: 'Third-generation carpenter specializing in custom built-ins, staircases, and fine woodworking. Every piece is crafted with precision.',
+    skills: ['Custom Cabinets', 'Staircases', 'Trim Work', 'Built-ins'],
+    portfolio: [
+      { title: 'Custom Library', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800', description: 'Floor-to-ceiling shelving' },
+      { title: 'Spiral Staircase', image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800', description: 'Handcrafted oak stairs' },
+      { title: 'Kitchen Cabinets', image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800', description: 'Custom walnut cabinets' },
+    ],
+    verified: true,
+    availability: 'available',
+  },
+  {
+    id: '9',
+    name: 'Amanda Foster',
+    company: 'Foster Interior Design & Build',
+    specialty: 'Interior Renovation',
+    experience: 9,
+    rating: 4.7,
+    reviewCount: 112,
+    hourlyRate: 75,
+    location: 'Nashville, TN',
+    bio: 'Combining design expertise with construction know-how to transform interiors. From concept to completion, creating spaces that inspire.',
+    skills: ['Space Planning', 'Drywall', 'Painting', 'Flooring'],
+    portfolio: [
+      { title: 'Modern Living Room', image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800', description: 'Contemporary redesign' },
+      { title: 'Accent Walls', image: 'https://images.unsplash.com/photo-1545324418-cc6e8fc5c5e9?w=800', description: 'Custom wall treatments' },
+      { title: 'Home Office', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800', description: 'Work-from-home upgrade' },
+    ],
+    verified: true,
+    availability: 'available',
+  },
+  {
+    id: '10',
+    name: 'Kevin O\'Brien',
+    company: 'O\'Brien Pool & Spa',
+    specialty: 'Pool Construction',
+    experience: 16,
+    rating: 4.8,
+    reviewCount: 89,
+    hourlyRate: 100,
+    location: 'Las Vegas, NV',
+    bio: 'Creating backyard paradises with custom pools, spas, and water features. Expert in desert climate pool construction and maintenance.',
+    skills: ['Pool Design', 'Spa Installation', 'Water Features', 'Pool Renovation'],
+    portfolio: [
+      { title: 'Infinity Pool', image: 'https://images.unsplash.com/photo-1572331165267-854da2b10ccc?w=800', description: 'Stunning infinity edge' },
+      { title: 'Resort-Style Spa', image: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800', description: 'Luxury spa with jets' },
+      { title: 'Natural Pool', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800', description: 'Eco-friendly design' },
+    ],
+    verified: true,
+    availability: 'busy',
+  },
+];
